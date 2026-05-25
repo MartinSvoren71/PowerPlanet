@@ -1,4 +1,4 @@
-# PowerPlanet / laser power meters / osx sw
+# PowerPlanet
 
 **by Jupiter Electronics**
 
@@ -145,4 +145,4 @@ MIT — see [`LICENSE`](LICENSE)
 
 ---
 
-*Made with ❤️ by [Jupiter Electronics](https://jupiterelectronics.com)*
+*Made with ❤️ by [Jupiter Electronics](https://jupiterelectronics.eu)*
